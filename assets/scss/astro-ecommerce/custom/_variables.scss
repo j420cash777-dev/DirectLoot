@@ -1,0 +1,191 @@
+// =========================================================
+// DirectLoot brand design tokens — "Dark Luxury Armory"
+// Source of truth: docs/brand/*.md
+// This file is imported before the theme and Bootstrap
+// defaults, so plain assignments here override every
+// `!default` declaration further down the cascade.
+// =========================================================
+
+// ---- Brand core (extracted from logo SVG) ----
+$brand-primary:    #FE9A00; // Legendary Amber — "Direct", primary CTAs
+$brand-parchment:  #E1D3BC; // Ancient Parchment — "Loot", display headings
+$brand-amber-dark: #C06800; // Keyhole bevel, primary button hover
+$brand-umber:      #673C03; // Keyhole inner shadow, metallic borders
+
+// ---- Dark UI surfaces ----
+$bg-canvas:        #0B0C0E; // Main page background
+$bg-surface:       #131519; // Cards, sidebars, checkout panels
+$bg-elevated:      #1C1F26; // Hover states, dropdowns, inputs, modals
+$border-subtle:    #2A2E38; // 1px structural borders, table dividers
+$text-muted-brand: #98948C; // Secondary metadata, flavor text, breadcrumbs
+
+// ---- Semantic & item rarity accents ----
+$status-verified:  #10B981; // In stock, online seller, verified escrow
+$rarity-unique:    #AF6025; // PoE uniques / Diablo mythic
+$rarity-currency:  #F5D08A; // Orbs, high runes, gold
+$rarity-service:   #38BDF8; // Boosting, carries, mirror services
+
+// ---- Game category accents ----
+$game-poe2: #F59E0B;
+$game-d4:   #DC2626;
+$game-d2r:  #3B82F6;
+$game-poe1: #E11D48;
+
+// ---- Theme colors ----
+$primary:   $brand-primary;
+$secondary: $border-subtle;
+$success:   $status-verified;
+$info:      $rarity-service;
+$warning:   $rarity-currency;
+$danger:    $game-d4;
+$light:     $bg-elevated;
+$dark:      $bg-surface;
+
+// ---- Neutral ramp (inverted for a dark canvas) ----
+$gray-100: $bg-elevated;
+$gray-200: $border-subtle;
+$gray-300: $border-subtle;
+$gray-400: #3E4350;
+$gray-500: #6B7280;
+$gray-600: $text-muted-brand;
+$gray-700: #C4BFB5;
+$gray-800: #DDD2BE;
+$gray-900: #EDE4D3;
+
+// ---- Body, text & headings ----
+$soft-background-color: $bg-canvas;
+$body-bg:        $bg-canvas;
+$body-color:     #C4BFB5;
+$font-color:     $text-muted-brand;
+$h-color:        $brand-parchment;
+$headings-color: $brand-parchment;
+$text-secondary: $text-muted-brand;
+$text-muted:     $text-muted-brand;
+
+// ---- Typography ----
+$font-family-display:    'Cinzel', Georgia, serif;
+$font-family-sans-serif: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+$font-family-pt-mono:    'JetBrains Mono', monospace;
+$font-family-monospace:  'JetBrains Mono', 'SFMono-Regular', Menlo, Consolas, monospace;
+$headings-font-family:   $font-family-display;
+
+// Type scale (desktop) from docs/brand/typography.md
+$font-size-base: .9375rem; // 15px body copy
+$h1-font-size:   2.75rem;  // 44px hero
+$h2-font-size:   1.875rem; // 30px section
+$h3-font-size:   1.125rem; // 18px card title
+$h4-font-size:   .875rem;  // 14px filter / label
+$h5-font-size:   1rem;
+$h6-font-size:   .875rem;
+$p-font-size:    .9375rem;
+
+$h1-line-height: 1.15;
+$h2-line-height: 1.2;
+$h3-line-height: 1.35;
+$h4-line-height: 1.4;
+$p-line-height:  1.6;
+
+$h1-font-weight: $font-weight-bolder; // 700
+$h2-font-weight: $font-weight-bold;   // 600
+$h3-font-weight: $font-weight-bolder; // 700
+$h4-font-weight: $font-weight-bold;   // 600
+$headings-font-weight: $font-weight-bold;
+
+$h1-letter-spacing:  .02em;
+$letter-wider:       .015em;
+$btn-letter-spacing: .02em;
+
+// ---- Geometry: chamfered 4px-6px corners, never pills ----
+$border-radius-default: 6px;
+$border-radius-sm:      4px;
+$border-radius-md:      6px;
+$border-radius-lg:      6px;
+$border-radius-xl:      8px;
+$border-radius-2xl:     8px;
+$border-radius-section: 6px;
+$rounded-pill:          6px;
+$btn-border-rounded:    6px;
+$badge-border-radius-custom: 4px;
+$nav-pills-border-radius:    6px;
+$card-border-radius:         6px;
+
+// ---- Buttons ----
+$btn-font-weight:    700;
+$btn-font-size:      .9375rem;
+$btn-border-radius:    6px;
+$btn-border-radius-sm: 4px;
+$btn-border-radius-lg: 6px;
+
+// Dark text on amber/currency fills for sufficient contrast
+$btn-primary-font-color:   $bg-canvas;
+$btn-warning-font-color:   $bg-canvas;
+$btn-info-font-color:      $bg-canvas;
+$btn-success-font-color:   $bg-canvas;
+$btn-danger-font-color:    #fff;
+$btn-secondary-font-color: $brand-parchment;
+$btn-dark-font-color:      $brand-parchment;
+$btn-light-font-color:     $brand-parchment;
+$btn-white-font-color:     $bg-canvas;
+
+$component-active-color: $bg-canvas;
+$component-active-bg:    $primary;
+
+// ---- Component surfaces ----
+$card-bg:            $bg-surface;
+$card-cap-bg:        $bg-elevated;
+$dropdown-bg:        $bg-elevated;
+$modal-content-bg:   $bg-surface;
+$popover-bg:         $bg-surface;
+$list-group-bg:      $bg-surface;
+$pagination-bg:      $bg-surface;
+$toast-background-color:         rgba(19, 21, 25, .95);
+$toast-header-background-color:  rgba(28, 31, 38, .95);
+$navbar-blur-bg-color:           rgba(11, 12, 14, .85);
+$navbar-blur-dark-bg-color:      rgba(11, 12, 14, .85);
+$nav-pills-background:           $bg-elevated;
+$nav-pills-link-active-bg:       $bg-elevated;
+$nav-pills-link-active-color:    $brand-parchment;
+$input-group-addon-bg:           $bg-elevated;
+$input-group-addon-color:        $brand-parchment;
+$accordion-button-active-color:  $brand-primary;
+$code-color:         $rarity-currency;
+$mark-bg:            rgba(254, 154, 0, .15);
+
+// ---- Forms ----
+$border-color:        $border-subtle;
+$input-bg:            $bg-elevated;
+$input-color:         #C4BFB5;
+$input-border-color:  $border-subtle;
+$input-focus-border-color: $brand-primary;
+$input-placeholder-color:  $text-muted-brand;
+$form-check-input-checked-color: $bg-canvas;
+$form-check-input-checked-bg-image: linear-gradient(310deg, $brand-primary 0%, $brand-amber-dark 100%);
+$form-switch-color:         #6E6A63;
+$form-switch-checked-color: $brand-primary;
+
+// ---- Gradients ----
+$primary-gradient:          $brand-primary;
+$primary-gradient-state:    $brand-amber-dark;
+$secondary-gradient:        $border-subtle;
+$secondary-gradient-state:  $bg-elevated;
+$info-gradient:             #38BDF8;
+$info-gradient-state:       #0EA5E9;
+$success-gradient:          #10B981;
+$success-gradient-state:    #059669;
+$danger-gradient:           #DC2626;
+$danger-gradient-state:     #B91C1C;
+$warning-gradient:          $rarity-currency;
+$warning-gradient-state:    $brand-primary;
+$dark-gradient:             $bg-surface;
+$dark-gradient-state:       $bg-canvas;
+$light-gradient:            $bg-elevated;
+$light-gradient-state:      $bg-surface;
+$dark-gradient-dark:        #1C1F26;
+$dark-gradient-state-dark:  #0B0C0E;
+
+$text-gradient-bg-primary: linear-gradient(310deg, #FE9A00, #C06800);
+$text-gradient-bg-info:    linear-gradient(310deg, #38BDF8, #0EA5E9);
+$text-gradient-bg-success: linear-gradient(310deg, #10B981, #059669);
+$text-gradient-bg-warning: linear-gradient(310deg, #F5D08A, #FE9A00);
+$text-gradient-bg-danger:  linear-gradient(310deg, #DC2626, #B91C1C);
+$text-gradient-bg-dark:    linear-gradient(310deg, #E1D3BC, #98948C);

@@ -5,21 +5,22 @@
 
 
 
-// Corporate colors
-$slate-900: #0f172a;
-$slate-800: #1e293b;
-$slate-700: #334155;
-$slate-600: #474568;
-$slate-500: #64748b;
-$slate-400: #94a3b8;
-$slate-350: #dde0e5;
-$slate-300: #cbd5e1;
+// DirectLoot neutral ramp — "slate" variables kept for template
+// compatibility but remapped to the brand's dark stone surfaces.
+$slate-900: #0B0C0E;
+$slate-800: #131519;
+$slate-700: #1C1F26;
+$slate-600: #2A2E38;
+$slate-500: #98948C;
+$slate-400: #C4BFB5;
+$slate-350: #DDD2BE;
+$slate-300: #E1D3BC;
 
 
 // $soft-background-color: #fbfbfb !default;
-$soft-background-color: #ffffff !default; // Testing
+$soft-background-color: #0B0C0E !default;
 $font-color:            $slate-500 !default;
-$h-color:               $slate-800 !default;
+$h-color:               $slate-300 !default;
 
 
 $blue:    #63B3ED !default;
@@ -289,14 +290,14 @@ $colors: (
 ) !default;
 // scss-docs-end colors-map
 
-$primary:       #3066ff !default;
-$secondary:     #9ba5b4 !default;
-$info:          #17a2b8 !default;
-$success:       #12a366 !default;
-$warning:       #ffc107 !default;
-$danger:        #dc3545 !default;
-$light:         $slate-300 !default;
-$dark:          $slate-800 !default;
+$primary:       #FE9A00 !default;
+$secondary:     #2A2E38 !default;
+$info:          #38BDF8 !default;
+$success:       #10B981 !default;
+$warning:       #F5D08A !default;
+$danger:        #DC2626 !default;
+$light:         #1C1F26 !default;
+$dark:          #131519 !default;
 
 // scss-docs-start theme-colors-map
 $theme-colors: (
@@ -673,7 +674,7 @@ $headings-font-family:        null !default;
 $headings-font-style:         null !default;
 $headings-font-weight:        400 !default;
 $headings-line-height:        1.2 !default;
-$headings-color:              $slate-800 !default;
+$headings-color:              $slate-300 !default;
 
 // scss-docs-start display-headings
 $display-font-sizes: (
@@ -769,7 +770,7 @@ $table-cell-padding-x-sm:     .25rem !default;
 
 $table-cell-vertical-align:   top !default;
 
-$table-color:                 $slate-500 !default;
+$table-color:                 $slate-400 !default;
 $table-bg:                    transparent !default;
 
 $table-th-font-weight:        null !default;
@@ -960,7 +961,7 @@ $form-label-margin-left:                .125rem !default;
 $form-label-font-size:                  .8125rem !default;
 $form-label-font-style:                 null !default;
 $form-label-font-weight:                $font-weight-bold !default;
-$form-label-color:                      $slate-700 !default;
+$form-label-color:                      $slate-400 !default;
 
 $input-padding-y:                       .6875rem !default;
 $input-padding-x:                       .75rem !default;
@@ -997,7 +998,7 @@ $input-focus-width:                     0px !default;
 $input-focus-box-shadow:                0 1px 3px 0 rgba(12, 26, 36, 0.1) !default;
 
 $input-placeholder-color:               $slate-400 !default;
-$input-plaintext-color:                 $slate-700 !default;
+$input-plaintext-color:                 $slate-400 !default;
 
 $input-height-border:                   $input-border-width * 2 !default;
 
@@ -1241,7 +1242,7 @@ $navbar-box-shadow:                 0 2px 12px 0 rgba(0, 0, 0, .16) !default;
 
 $navbar-nav-link-padding-x:         .5rem !default;
 $navbar-nav-link-padding:           $navbar-nav-link-padding-x 1rem !default;
-$navbar-nav-link-color:             $slate-500 !default;
+$navbar-nav-link-color:             $slate-400 !default;
 
 $navbar-brand-font-size:            $font-size-sm !default;
 // Compute the navbar-brand padding-y so the navbar-brand will have the same height as navbar-text and nav-link
@@ -1307,7 +1308,7 @@ $dropdown-divider-bg:               $dropdown-border-color !default;
 $dropdown-divider-margin-y:         $spacer * 0.5 !default;
 $dropdown-box-shadow:               $box-shadow-lg !default;
 
-$dropdown-link-color:               $slate-500 !default;
+$dropdown-link-color:               $slate-400 !default;
 $dropdown-link-hover-color:         $h-color !default;
 $dropdown-link-hover-bg:            $gray-200 !default;
 
@@ -1396,7 +1397,7 @@ $card-group-margin:                 $grid-gutter-width * 0.5 !default;
 // Accordion
 $accordion-padding-y:                     1rem !default;
 $accordion-padding-x:                     1rem !default;
-$accordion-color:                         $slate-500 !default;
+$accordion-color:                         $slate-400 !default;
 $accordion-bg:                            transparent !default;
 $accordion-border-width:                  0 !default;
 $accordion-border-color:                  rgba($black, .125) !default;
@@ -1467,7 +1468,7 @@ $popover-header-color:              $headings-color !default;
 $popover-header-padding-y:          .5rem !default;
 $popover-header-padding-x:          $spacer !default;
 
-$popover-body-color:                $slate-500 !default;
+$popover-body-color:                $slate-400 !default;
 $popover-body-padding-y:            $spacer !default;
 $popover-body-padding-x:            $spacer !default;
 
